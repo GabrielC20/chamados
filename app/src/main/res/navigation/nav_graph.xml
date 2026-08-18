@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragmentoListaChamados">
+
+    <fragment
+        android:id="@+id/fragmentoListaChamados"
+        android:name="facemp.edu.br.chamados.FragmentoListaChamados"
+        android:label="Lista de Chamados"
+        tools:layout="@layout/fragment_ticket_list">
+
+        <action
+            android:id="@+id/action_lista_to_add_edit"
+            app:destination="@id/fragmentoAdicionarEditarChamado" />
+        
+        <action
+            android:id="@+id/action_lista_to_add_empresa"
+            app:destination="@id/fragmentoAdicionarEditarEmpresa" />
+        
+        <action
+            android:id="@+id/action_lista_to_lista_empresas"
+            app:destination="@id/fragmentoListaEmpresas" />
+        
+        <action
+            android:id="@+id/action_lista_to_dashboard"
+            app:destination="@id/fragmentoDashboard" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentoAdicionarEditarChamado"
+        android:name="facemp.edu.br.chamados.FragmentoAdicionarEditarChamado"
+        android:label="Adicionar/Editar Chamado"
+        tools:layout="@layout/fragment_add_edit_ticket">
+
+        <argument
+            android:name="chamado"
+            app:argType="facemp.edu.br.chamados.Chamado"
+            android:defaultValue="@null"
+            app:nullable="true" />
+
+        <action
+            android:id="@+id/action_add_edit_to_lista"
+            app:destination="@id/fragmentoListaChamados"
+            app:popUpTo="@id/fragmentoListaChamados"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentoAdicionarEditarEmpresa"
+        android:name="facemp.edu.br.chamados.FragmentoAdicionarEditarEmpresa"
+        android:label="Cadastrar Empresa"
+        tools:layout="@layout/fragment_add_edit_company">
+
+        <argument
+            android:name="empresa"
+            app:argType="facemp.edu.br.chamados.Empresa"
+            android:defaultValue="@null"
+            app:nullable="true" />
+
+        <action
+            android:id="@+id/action_add_empresa_to_lista"
+            app:destination="@id/fragmentoListaChamados"
+            app:popUpTo="@id/fragmentoListaChamados"
+            app:popUpToInclusive="false" />
+        
+        <action
+            android:id="@+id/action_add_empresa_to_lista_empresas"
+            app:destination="@id/fragmentoListaEmpresas"
+            app:popUpTo="@id/fragmentoListaEmpresas"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentoListaEmpresas"
+        android:name="facemp.edu.br.chamados.FragmentoListaEmpresas"
+        android:label="Gerenciar Empresas"
+        tools:layout="@layout/fragment_company_list">
+
+        <action
+            android:id="@+id/action_lista_empresas_to_add_empresa"
+            app:destination="@id/fragmentoAdicionarEditarEmpresa" />
+        
+        <action
+            android:id="@+id/action_lista_empresas_to_edit_empresa"
+            app:destination="@id/fragmentoAdicionarEditarEmpresa" />
+        
+        <action
+            android:id="@+id/action_lista_empresas_to_dashboard"
+            app:destination="@id/fragmentoDashboard" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentoDashboard"
+        android:name="facemp.edu.br.chamados.FragmentoDashboard"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard">
+
+        <action
+            android:id="@+id/action_dashboard_to_lista"
+            app:destination="@id/fragmentoListaChamados"
+            app:popUpTo="@id/fragmentoListaChamados"
+            app:popUpToInclusive="false" />
+        
+        <action
+            android:id="@+id/action_dashboard_to_lista_empresas"
+            app:destination="@id/fragmentoListaEmpresas" />
+    </fragment>
+</navigation>

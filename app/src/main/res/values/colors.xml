@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#1565C0</color>
+    <color name="background">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="status_concluido">#4CAF50</color>
+    <color name="status_em_aberto">#FFC107</color>
+    <color name="status_nao_concluido">#F44336</color>
+    <color name="status_pendente">#FF9800</color>
+    
+    <!-- Card Colors for Ticket List -->
+    <color name="card_pendente_background">#3D2817</color>
+    <color name="card_pendente_stroke">#FF9800</color>
+    <color name="card_normal_background">#1E1E1E</color>
+    <color name="card_normal_stroke">#2A2A2A</color>
+    
+    <!-- Dark Mode Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="card_background_dark">#2D2D2D</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B3B3B3</color>
+
+</resources>

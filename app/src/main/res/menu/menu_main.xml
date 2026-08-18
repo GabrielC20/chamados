@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="facemp.edu.br.chamados.MainActivity">
+    <item
+        android:id="@+id/action_dashboard"
+        android:orderInCategory="40"
+        android:title="@string/action_dashboard"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_gerenciar_empresas"
+        android:orderInCategory="45"
+        android:title="@string/action_gerenciar_empresas"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_relatorio_pdf"
+        android:orderInCategory="50"
+        android:title="@string/action_relatorio_pdf"
+        android:icon="@drawable/ic_launcher_foreground"
+        app:showAsAction="never" />
+</menu>

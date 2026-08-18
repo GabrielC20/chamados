@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Acesso ao diretório de downloads externo -->
+    <external-path name="downloads" path="Download/" />
+    
+    <!-- Acesso ao diretório de arquivos externos do app -->
+    <external-files-path name="external_files" path="." />
+    
+    <!-- Acesso ao diretório de cache externo -->
+    <external-cache-path name="external_cache" path="." />
+    
+    <!-- Acesso ao diretório de arquivos do app -->
+    <files-path name="internal_files" path="." />
+    
+    <!-- Acesso ao diretório de cache do app -->
+    <cache-path name="cache" path="." />
+</paths>

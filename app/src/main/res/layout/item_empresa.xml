@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="8dp"
+    app:strokeColor="#2A2A2A"
+    app:strokeWidth="1dp"
+    app:cardBackgroundColor="#1E1E1E">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <!-- Nome da Empresa -->
+        <TextView
+            android:id="@+id/text_nome_empresa"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nome da Empresa"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- CNPJ -->
+        <TextView
+            android:id="@+id/text_cnpj"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#BBBBBB"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/text_nome_empresa"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Endereço -->
+        <TextView
+            android:id="@+id/text_endereco"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#BBBBBB"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/text_cnpj"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Telefone -->
+        <TextView
+            android:id="@+id/text_telefone"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/text_endereco"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Botões -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/text_telefone">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_editar_empresa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Editar"
+                android:layout_marginEnd="12dp"
+                app:icon="@android:drawable/ic_menu_edit"
+                app:iconTint="#FFFFFF"
+                app:backgroundTint="#2962FF"
+                app:rippleColor="#88FFFFFF"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="14dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_excluir_empresa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Excluir"
+                app:icon="@android:drawable/ic_menu_delete"
+                app:iconTint="#FFFFFF"
+                app:backgroundTint="#D32F2F"
+                app:rippleColor="#88FFFFFF"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="14dp"/>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
