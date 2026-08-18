@@ -2,7 +2,7 @@
 
 Aplicativo Android para gestão de chamados de suporte técnico, com controle de empresas atendidas, localização do atendimento, dashboard de indicadores e geração de relatórios em PDF.
 
-Projeto acadêmico desenvolvido para a disciplina de Desenvolvimento Mobile (FACEMP).
+
 
 ## Funcionalidades
 
